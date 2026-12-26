@@ -76,6 +76,7 @@ The current references below are publicly hosted on GitHub Pages and do not requ
 
 | Project | Public access | Reference scope |
 | --- | --- | --- |
+| Cloud Agent Patterns | [Open interactive demo](https://sushant-nemade.github.io/cloud-agent-patterns/) | Three verified Cloud Run paths covering structured evaluation, document grounding and BigQuery vector retrieval; browser examples use fixed responses |
 | AI Blog Publisher | [Open demo](https://sushant-nemade.github.io/ai-blog-publisher/) | Synthetic article reader |
 | GitPulse | [Open demo](https://sushant-nemade.github.io/gitpulse/) | Fictional audience dashboard |
 | Market Insight | [Open demo](https://sushant-nemade.github.io/MarketInsight/) | Fictional financial research |
