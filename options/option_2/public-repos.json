@@ -1,9 +1,23 @@
 {
   "schema_version": 1,
   "username": "Sushant-Nemade",
-  "retrieved_at": "2026-12-25T11:33:14+00:00",
+  "retrieved_at": "2026-12-26T10:59:41+00:00",
   "source": "https://api.github.com/users/Sushant-Nemade/repos",
   "repositories": [
+    {
+      "name": "cloud-agent-patterns",
+      "url": "https://github.com/Sushant-Nemade/cloud-agent-patterns",
+      "description": "Three Gemini agent patterns on Google Cloud: structured evaluation, document-grounded chat, and BigQuery vector retrieval.",
+      "primary_language": "Python",
+      "languages": {
+        "Python": 42944,
+        "Shell": 6178,
+        "Procfile": 225
+      },
+      "stars": 0,
+      "forks": 0,
+      "archived": false
+    },
     {
       "name": "oss-atlas",
       "url": "https://github.com/Sushant-Nemade/oss-atlas",
@@ -112,7 +126,7 @@
       "description": null,
       "primary_language": "HTML",
       "languages": {
-        "HTML": 79302,
+        "HTML": 85756,
         "CSS": 1594
       },
       "stars": 0,
@@ -433,17 +447,18 @@
     }
   ],
   "language_bytes": {
-    "Python": 1647567,
-    "HTML": 463604,
+    "Python": 1690511,
+    "HTML": 470058,
     "TypeScript": 222827,
     "CSS": 66393,
     "JavaScript": 52052,
     "Java": 37383,
     "Dockerfile": 9401,
+    "Shell": 7732,
     "PowerShell": 4725,
     "Batchfile": 1558,
-    "Shell": 1554,
     "Makefile": 552,
-    "Mako": 297
+    "Mako": 297,
+    "Procfile": 225
   }
 }
